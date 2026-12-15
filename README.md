@@ -9,6 +9,7 @@ Here it is a [WarRaft](https://github.com/WarRaft) project: the map as files
 (`root/`, every file of the archive), built by the VS Code extension
 (`wc3.bni`: Warcraft III 1.26a, the build in `build/map.w3x`).
 
-`root/war3map.j` is the script World Editor saved with the map, and
-`root/war3map.wtg`, `root/war3map.wct` its triggers: kept as the authors
-left them, they are what our build's script is compared against.
+`root/war3map.wtg`, `root/war3map.wct` are the map's triggers as the
+authors left them; the build makes `war3map.j` of them (World Editor's
+script, compared against ours with the same state of the map, was taken
+out after), and the game needs no `war3map.shd`.
