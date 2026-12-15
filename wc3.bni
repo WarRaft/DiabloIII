@@ -20,6 +20,8 @@ root=root
 // Another [build] with a name= is another build: debug, release ...
 [build]
 out=build/map.w3x
+// After loading, the game begins at once (wc3-run): no "press any key".
+press_key=0
 
 // Icons made from pictures (the image viewer's As Icon): their sources' folder,
 // never built into the map; BTN, DISBTN ... made when the map names them.
