@@ -1,0 +1,12 @@
+[Misc]
+MaxHeroLevel=100
+HeroFactorXP=80,70,60,50,40
+MaxUnitLevel=40
+AgiAttackSpeedBonus=0.0
+AgiDefenseBonus=0.4
+TradingIncSmall=1
+TradingIncLarge=1
+GoldMineMaxGold=5
+LowGoldAmount=5
+IntRegenBonus=0.0
+

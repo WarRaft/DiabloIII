@@ -1,0 +1,45 @@
+[FrameDef]
+LOADING_LOADING=Created by CloudWolf
+LOADING_PRESS_A_KEY=Press any key to continue
+LOADING_WAITING_FOR_PLAYERS=Waiting for other players...
+AGILITY=TRIGSTR_1409
+COLON_AGILITY=TRIGSTR_1410
+INTELLIGENCE=TRIGSTR_1414
+INTELLECT=TRIGSTR_1413
+COLON_INTELLECT=TRIGSTR_1411
+INVENTORY=TRIGSTR_1806
+COLON_STRENGTH=TRIGSTR_1412
+STRENGTH=TRIGSTR_1416
+RESOURCE_UBERTIP_LUMBER=TRIGSTR_1421
+LUMBER=TRIGSTR_1418
+COLON_LUMBER=TRIGSTR_1417
+QUESTSOPTIONAL=TRIGSTR_1420
+QUESTSMAIN=TRIGSTR_1419
+GOLD=TRIGSTR_1453
+COLON_GOLD=TRIGSTR_1452
+RESOURCE_UBERTIP_GOLD=TRIGSTR_1454
+TEAM_RESOURCES=TRIGSTR_1662
+COLON_FOOD_MAX=TRIGSTR_1658
+COLON_FOOD_PROVIDED=TRIGSTR_1656
+COLON_FOOD_USED=TRIGSTR_1657
+COLON_FOOD=TRIGSTR_1655
+COLON_UPKEEP=TRIGSTR_1659
+RESOURCE_UBERTIP_UPKEEP=TRIGSTR_1661
+KEY_MENU=TRIGSTR_1660
+UPKEEP_NONE=TRIGSTR_6308
+UPKEEP_LOW=TRIGSTR_6309
+UPKEEP_HIGH=TRIGSTR_6310
+
+[CustomSkin]
+CommandAttack=ReplaceableTextures\CommandButtons\BTN_CMD_Attack.blp
+CommandCancel=ReplaceableTextures\CommandButtons\BTN_CMD_Cancel.blp
+CommandHoldPosition=ReplaceableTextures\CommandButtons\BTN_CMD_Hold.blp
+CommandMove=ReplaceableTextures\CommandButtons\BTN_CMD_Move.blp
+CommandPatrol=ReplaceableTextures\CommandButtons\BTN_CMD_Patrol.blp
+CommandStop=ReplaceableTextures\CommandButtons\BTN_CMD_Stop.blp
+LumberIcon=ReplaceableTextures\CommandButtons\BTN_CR_gravedance.blp
+AllianceLumberDisabled=ReplaceableTextures\CommandButtons\BTN_CR_gravedance.blp
+AllianceLumber=ReplaceableTextures\CommandButtons\BTN_CR_gravedance.blp
+GoldIcon=ReplaceableTextures\PassiveButtons\PASBTNGnollCommandAura.blp
+CommandNewSkill=ReplaceableTextures\CommandButtons\BTN_CMD_New.blp
+
