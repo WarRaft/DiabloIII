@@ -12,4 +12,4 @@ Here it is a [WarRaft](https://github.com/WarRaft) project: the map as files
 `root/war3map.wtg`, `root/war3map.wct` are the map's triggers as the
 authors left them; the build makes `war3map.j` of them (World Editor's
 script, compared against ours with the same state of the map, was taken
-out after), and the game needs no `war3map.shd`.
+out after); `war3map.shd` and `war3map.imp` aren't kept (the build lists the imported files itself).
