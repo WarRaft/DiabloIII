@@ -3,7 +3,7 @@
 // Trigger: Charger 5
 //===========================================================================
 function Trig_Charger_5_Conditions returns boolean
-    return not ( not ( GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 26000.00 * udg_Boss_HP * 0.40 ) )
+    return GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 26000.00 * udg_Boss_HP * 0.40
 endfunction
 
 function Trig_Charger_5_Actions

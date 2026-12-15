@@ -4,7 +4,7 @@
 // Trigger: Fire Bomb
 //===========================================================================
 function Trig_Fire_Bomb_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'ANab' ) )
+    return GetSpellAbilityId() == 'ANab'
 endfunction
 
 function Trig_Fire_Bomb_Actions

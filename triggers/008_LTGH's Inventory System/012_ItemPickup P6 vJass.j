@@ -3,7 +3,7 @@
 //TESH.alwaysfold=0
 //Rest
 function Trig_ItemPickup_P6_vJass_Conditions returns boolean
-    return not ( not ( udg_Heroes[6] == GetTriggerUnit() ) )
+    return udg_Heroes[6] == GetTriggerUnit()
 endfunction
 
 
@@ -35,7 +35,7 @@ function Trig_ItemPickup_P6_vJass_Actions
     bj_forLoopAIndexEnd = 34
     loop
         exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-        if not ( not (not ( not ( udg_Inventory_Item_Player6[bj_forLoopAIndex] == null ) ) and not ( not (not udg_Inventory_Found_Slot) )) ) then
+        if udg_Inventory_Item_Player6[bj_forLoopAIndex] == null and not udg_Inventory_Found_Slot then
             udg_A_Inventory_FirstEmpty_Player6 = bj_forLoopAIndex
             udg_Inventory_Found_Slot = true
         else

@@ -2,7 +2,7 @@
 // Trigger: Mirror Image
 //===========================================================================
 function Trig_Mirror_Image_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A043' ) )
+    return GetSpellAbilityId() == 'A043'
 endfunction
 
 function Trig_Mirror_Image_Actions

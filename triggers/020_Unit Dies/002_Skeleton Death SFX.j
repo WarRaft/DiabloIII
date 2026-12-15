@@ -2,7 +2,7 @@
 // Trigger: Skeleton Death SFX
 //===========================================================================
 function Trig_Skeleton_Death_SFX_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'u002' or GetUnitTypeId(GetTriggerUnit()) == 'u006' or GetUnitTypeId(GetTriggerUnit()) == 'u007' or GetUnitTypeId(GetTriggerUnit()) == 'u009' or GetUnitTypeId(GetTriggerUnit()) == 'u004' or GetUnitTypeId(GetTriggerUnit()) == 'u005' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'u002' or GetUnitTypeId(GetTriggerUnit()) == 'u006' or GetUnitTypeId(GetTriggerUnit()) == 'u007' or GetUnitTypeId(GetTriggerUnit()) == 'u009' or GetUnitTypeId(GetTriggerUnit()) == 'u004' or GetUnitTypeId(GetTriggerUnit()) == 'u005'
 endfunction
 
 function Trig_Skeleton_Death_SFX_Actions

@@ -2,7 +2,7 @@
 // Trigger: TP Rage
 //===========================================================================
 function Trig_TP_Rage_Conditions returns boolean
-    return not ( not ( GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 20000.00 * udg_Boss_HP * 0.50 ) )
+    return GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 20000.00 * udg_Boss_HP * 0.50
 endfunction
 
 function Trig_TP_Rage_Actions

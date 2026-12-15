@@ -2,7 +2,7 @@
 // Trigger: Combo Axe Throw Copy
 //===========================================================================
 function Trig_Combo_Axe_Throw_Copy_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A041' ) )
+    return GetSpellAbilityId() == 'A041'
 endfunction
 
 function Trig_Combo_Axe_Throw_Copy_Actions

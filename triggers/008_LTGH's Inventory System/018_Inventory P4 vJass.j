@@ -3,7 +3,7 @@
 //TESH.alwaysfold=0
 
 function Trig_Inventory_P4_vJass_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'e001' ) ) and not ( not ( GetTriggerPlayer() == Player(3) ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'e001' and GetTriggerPlayer() == Player(3)
 endfunction
 
 
@@ -12,27 +12,27 @@ endfunction
 
 
 function Trig_Inventory_P4_vJass_Func004Func017Func006Func001Func001C returns boolean
-    return not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Potion_Item_Type_Pickup[bj_forLoopAIndex] ) )
+    return udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Potion_Item_Type_Pickup[bj_forLoopAIndex]
 endfunction
 
 
 function Trig_Inventory_P4_vJass_Func004Func017Func009Func001C returns boolean
-    return not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Helmet_Item_Type[bj_forLoopAIndex] ) )
+    return udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Helmet_Item_Type[bj_forLoopAIndex]
 endfunction
 
 function Trig_Inventory_P4_vJass_Func004Func017Func011Func001C returns boolean
-    return not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Shoulders_Item_Type[bj_forLoopAIndex] ) )
+    return udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Shoulders_Item_Type[bj_forLoopAIndex]
 endfunction
 
 
 
 function Trig_Inventory_P4_vJass_Func004Func017Func017Func001C returns boolean
-    return not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Pants_Item_Type[bj_forLoopAIndex] ) )
+    return udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Pants_Item_Type[bj_forLoopAIndex]
 endfunction
 
 
 function Trig_Inventory_P4_vJass_Func004Func017Func021Func001C returns boolean
-    return not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Boots_Item_Type[bj_forLoopAIndex] ) )
+    return udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Boots_Item_Type[bj_forLoopAIndex]
 endfunction
 
 
@@ -41,7 +41,7 @@ endfunction
 
 
 function Trig_Inventory_P4_vJass_Func006Func005Func001Func001C returns boolean
-    return not ( not ( udg_A_Inventory_Item_ID_Player4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == bj_forLoopAIndex ) )
+    return udg_A_Inventory_Item_ID_Player4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == bj_forLoopAIndex
 endfunction
 
 
@@ -84,7 +84,7 @@ function Trig_Inventory_P4_vJass_Actions
     ClearSelectionForPlayer( GetTriggerPlayer() )
     SelectUnitForPlayerSingle( udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())], GetTriggerPlayer() )
     // Select a slot
-    if not ( not (not udg_Inventory_Selected_Is_True[GetConvertedPlayerId(GetTriggerPlayer())]) ) and not ( not ( udg_A_Inventory_Item_ID_Player4[GetUnitUserData(GetTriggerUnit())] != 0 ) ) then
+    if not udg_Inventory_Selected_Is_True[GetConvertedPlayerId(GetTriggerPlayer())] and udg_A_Inventory_Item_ID_Player4[GetUnitUserData(GetTriggerUnit())] != 0 then
         if Trig_Inventory_P1_GUI_Copy_Func004Func001C() then
             bj_forLoopAIndex = 1
             bj_forLoopAIndexEnd = 20
@@ -131,12 +131,12 @@ function Trig_Inventory_P4_vJass_Actions
         // Remove Selection and Hide Multiboard if already selected
         if true then
             // Weapon
-            if not ( not ( udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_ARTIFACT ) ) then
+            if udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_ARTIFACT then
                 bj_forLoopAIndex = 1
                 bj_forLoopAIndexEnd = 100
                 loop
                     exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-                    if not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Weapon_Item_Type[bj_forLoopAIndex] ) ) then
+                    if udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Weapon_Item_Type[bj_forLoopAIndex] then
                         if GetLocalPlayer() == GetTriggerPlayer() then
                         MultiboardDisplay(udg_A_Multiboard_Weapons[bj_forLoopAIndex], true)
                         endif
@@ -146,12 +146,12 @@ function Trig_Inventory_P4_vJass_Actions
                 // Chest
             endif
             // Chest
-            if not ( not ( udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_CAMPAIGN ) ) then
+            if udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_CAMPAIGN then
                 bj_forLoopAIndex = 1
                 bj_forLoopAIndexEnd = 20
                 loop
                     exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-                    if not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Chest_Item_Type[bj_forLoopAIndex] ) ) then
+                    if udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Chest_Item_Type[bj_forLoopAIndex] then
                         if GetLocalPlayer() == GetTriggerPlayer() then
                         MultiboardDisplay(udg_A_Multiboard_Chest[bj_forLoopAIndex], true)
                         endif
@@ -160,7 +160,7 @@ function Trig_Inventory_P4_vJass_Actions
                 endloop
             endif
             // Potions
-            if not ( not ( udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_POWERUP ) ) then
+            if udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_POWERUP then
                 bj_forLoopAIndex = 1
                 bj_forLoopAIndexEnd = 20
                 loop
@@ -203,7 +203,7 @@ function Trig_Inventory_P4_vJass_Actions
             bj_forLoopAIndexEnd = 20
             loop
                 exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-                if not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Neckless_Item_Type[bj_forLoopAIndex] ) ) then
+                if udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Neckless_Item_Type[bj_forLoopAIndex] then
                     if GetLocalPlayer() == GetTriggerPlayer() then
                     MultiboardDisplay(udg_A_Multiboard_Neckless[bj_forLoopAIndex], true)
                     endif
@@ -215,7 +215,7 @@ function Trig_Inventory_P4_vJass_Actions
             bj_forLoopAIndexEnd = 20
             loop
                 exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-                if not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Gloves_Item_Type[bj_forLoopAIndex] ) ) then
+                if udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Gloves_Item_Type[bj_forLoopAIndex] then
                     if GetLocalPlayer() == GetTriggerPlayer() then
                     MultiboardDisplay(udg_A_Multiboard_Gloves[bj_forLoopAIndex], true)
                     endif
@@ -239,7 +239,7 @@ function Trig_Inventory_P4_vJass_Actions
             bj_forLoopAIndexEnd = 20
             loop
                 exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-                if not ( not ( udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Belt_Item_Type[bj_forLoopAIndex] ) ) then
+                if udg_A_Item_Type_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == udg_A_Belt_Item_Type[bj_forLoopAIndex] then
                     if GetLocalPlayer() == GetTriggerPlayer() then
                     MultiboardDisplay(udg_A_Multiboard_Belt[bj_forLoopAIndex], true)
                     endif
@@ -263,7 +263,7 @@ function Trig_Inventory_P4_vJass_Actions
             bj_forLoopAIndexEnd = 20
             loop
                 exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-                if not ( not ( udg_A_Item_Type_4[GetUnitUserData(GetTriggerUnit())] == udg_A_Ring_Item_Type[bj_forLoopAIndex] ) ) then
+                if udg_A_Item_Type_4[GetUnitUserData(GetTriggerUnit())] == udg_A_Ring_Item_Type[bj_forLoopAIndex] then
                     if GetLocalPlayer() == GetTriggerPlayer() then
                     MultiboardDisplay(udg_A_Multiboard_Ring[bj_forLoopAIndex], true)
                     endif
@@ -279,14 +279,14 @@ function Trig_Inventory_P4_vJass_Actions
         RemoveDestructable( udg_Selection_Circle[GetConvertedPlayerId(GetTriggerPlayer())] )
         udg_Selection_Circle[GetConvertedPlayerId(GetTriggerPlayer())] = null
         // One handed weapons
-        if not ( not ( GetUnitUserData(GetTriggerUnit()) == 10 ) ) and not ( not ( udg_A_Inventory_Item_ID_Player4[10] == 0 ) ) and not ( not ( udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_ARTIFACT ) ) then
+        if GetUnitUserData(GetTriggerUnit()) == 10 and udg_A_Inventory_Item_ID_Player4[10] == 0 and udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_ARTIFACT then
             bj_forLoopAIndex = 1
             bj_forLoopAIndexEnd = 100
             loop
                 exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
                 if Trig_Inventory_P4_vJass_Func006Func005Func001Func001C() then
                     // Temporary Solution: Restricts heroes' ability to add two weapons of same type to prevent bugs.
-                    if not ( not ( udg_A_Item_Type_4[11] == udg_A_Weapon_Item_Type[bj_forLoopAIndex] ) ) then
+                    if udg_A_Item_Type_4[11] == udg_A_Weapon_Item_Type[bj_forLoopAIndex] then
                         // Remove old icon
                         udg_Inventory_Selected_True_False[GetConvertedPlayerId(GetTriggerPlayer())] = 0
                         udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())] = 0
@@ -336,14 +336,14 @@ function Trig_Inventory_P4_vJass_Actions
             endloop
         endif
         // Want to Duelwield?
-        if not ( not ( 'Otch' == GetUnitTypeId(udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())]) ) ) and not ( not ( GetUnitUserData(GetTriggerUnit()) == 11 ) ) and not ( not ( udg_A_Inventory_Item_ID_Player4[11] == 0 ) ) and not ( not ( udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_ARTIFACT ) ) then
+        if 'Otch' == GetUnitTypeId(udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())]) and GetUnitUserData(GetTriggerUnit()) == 11 and udg_A_Inventory_Item_ID_Player4[11] == 0 and udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_ARTIFACT then
             bj_forLoopAIndex = 1
             bj_forLoopAIndexEnd = 100
             loop
                 exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
                 if Trig_Inventory_P4_vJass_Func006Func005Func001Func001C() then
                     // Temporary Solution: Restricts heroes' ability to add two weapons of same type to prevent bugs.
-                    if not ( not ( udg_A_Item_Type_4[10] == udg_A_Weapon_Item_Type[bj_forLoopAIndex] ) ) then
+                    if udg_A_Item_Type_4[10] == udg_A_Weapon_Item_Type[bj_forLoopAIndex] then
                         // Remove old icon
                         udg_Inventory_Selected_True_False[GetConvertedPlayerId(GetTriggerPlayer())] = 0
                         udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())] = 0
@@ -393,7 +393,7 @@ function Trig_Inventory_P4_vJass_Actions
             endloop
         endif
         // Chest Armour
-        if not ( not ( GetUnitUserData(GetTriggerUnit()) == 5 ) ) and not ( not ( udg_A_Inventory_Item_ID_Player4[5] == 0 ) ) and not ( not ( udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_CAMPAIGN ) ) then
+        if GetUnitUserData(GetTriggerUnit()) == 5 and udg_A_Inventory_Item_ID_Player4[5] == 0 and udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_CAMPAIGN then
             bj_forLoopAIndex = 1
             bj_forLoopAIndexEnd = 100
             loop
@@ -438,7 +438,7 @@ function Trig_Inventory_P4_vJass_Actions
             endloop
         endif
         // Potions
-        if not ( not ( udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_POWERUP ) ) and not ( not ( udg_A_Inventory_Item_ID_Player4[GetUnitUserData(GetTriggerUnit())] == 0 ) ) and not ( not Trig_Inventory_P1_GUI_Copy_Func006Func011Func004C() ) then
+        if udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_POWERUP and udg_A_Inventory_Item_ID_Player4[GetUnitUserData(GetTriggerUnit())] == 0 and Trig_Inventory_P1_GUI_Copy_Func006Func011Func004C() then
             bj_forLoopAIndex = 1
             bj_forLoopAIndexEnd = 100
             loop
@@ -517,7 +517,7 @@ function Trig_Inventory_P4_vJass_Actions
         endif
 
         // Every other item.
-        if not ( not ( udg_A_Inventory_Item_ID_Player4[GetUnitUserData(GetTriggerUnit())] == 0 ) ) and not ( not ( udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_CHARGED ) ) and not ( not Trig_Inventory_P1_GUI_Copy_Func006Func015Func011C() ) then
+        if udg_A_Inventory_Item_ID_Player4[GetUnitUserData(GetTriggerUnit())] == 0 and udg_A_Item_Class_4[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]] == ITEM_TYPE_CHARGED and Trig_Inventory_P1_GUI_Copy_Func006Func015Func011C() then
             // Helmet
             if Trig_Inventory_P1_GUI_Copy_Func006Func015Func002C() then
                 bj_forLoopAIndex = 1
@@ -700,7 +700,7 @@ function Trig_Inventory_P4_vJass_Actions
             endif
         endif
         // Drop Item
-        if not ( not ( GetTriggerUnit() == gg_unit_e001_0523 ) ) then
+        if GetTriggerUnit() == gg_unit_e001_0523 then
             if Trig_DenyRemoveAbility() then
                 UnitRemoveAbilityBJ( udg_A_Item_Ability_4_1[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]], udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())] )
                 UnitRemoveAbilityBJ( udg_A_Item_Ability_4_2[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]], udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())] )
@@ -709,12 +709,12 @@ function Trig_Inventory_P4_vJass_Actions
                 UnitRemoveAbilityBJ( udg_A_Item_Ability_4_5[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]], udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())] )
             endif
             // If Ress are equipped
-            if not ( not Trig_Inventory_P1_GUI_Copy_Func006Func013Func001Func001Func002Func003C() ) then
+            if Trig_Inventory_P1_GUI_Copy_Func006Func013Func001Func001Func002Func003C() then
                 udg_Inventory_Revive_Count[GetConvertedPlayerId(GetTriggerPlayer())] = udg_Inventory_Revive_Count[GetConvertedPlayerId(GetTriggerPlayer())] - 1
                 SetPlayerStateBJ( GetTriggerPlayer(), PLAYER_STATE_RESOURCE_LUMBER, udg_Inventory_Revive_Count[GetConvertedPlayerId(GetTriggerPlayer())] )
             endif
             // If Potions are equipped
-            if not ( not Trig_Inventory_P1_GUI_Copy_Func006Func017Func006Func002C() ) then
+            if Trig_Inventory_P1_GUI_Copy_Func006Func017Func006Func002C() then
                 bj_forLoopBIndex = 1
                 bj_forLoopBIndexEnd = 3
                 loop
@@ -770,7 +770,7 @@ function Trig_Inventory_P4_vJass_Actions
         bj_forLoopAIndexEnd = 34
         loop
             exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-            if not ( not ( udg_A_Inventory_Item_ID_Player4[bj_forLoopAIndex] == 0 ) ) and not ( not ( GetUnitUserData(GetTriggerUnit()) == bj_forLoopAIndex ) ) then
+            if udg_A_Inventory_Item_ID_Player4[bj_forLoopAIndex] == 0 and GetUnitUserData(GetTriggerUnit()) == bj_forLoopAIndex then
                 if Trig_DenyRemoveAbility() then
                     UnitRemoveAbilityBJ( udg_A_Item_Ability_4_1[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]], udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())] )
                     UnitRemoveAbilityBJ( udg_A_Item_Ability_4_2[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]], udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())] )
@@ -779,7 +779,7 @@ function Trig_Inventory_P4_vJass_Actions
                     UnitRemoveAbilityBJ( udg_A_Item_Ability_4_5[udg_Inventory_Selected_Slot[GetConvertedPlayerId(GetTriggerPlayer())]], udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())] )
                 endif
                 // If Ress are equipped
-                if not ( not Trig_Inventory_P1_GUI_Copy_Func006Func013Func001Func001Func002Func003C() ) then
+                if Trig_Inventory_P1_GUI_Copy_Func006Func013Func001Func001Func002Func003C() then
                     bj_forLoopBIndex = 1
                     bj_forLoopBIndexEnd = 3
                     loop
@@ -790,7 +790,7 @@ function Trig_Inventory_P4_vJass_Actions
                     endloop
                 endif
                 // If Potions are equipped
-                if not ( not Trig_Inventory_P1_GUI_Copy_Func006Func017Func006Func002C() ) then
+                if Trig_Inventory_P1_GUI_Copy_Func006Func017Func006Func002C() then
                     bj_forLoopBIndex = 1
                     bj_forLoopBIndexEnd = 3
                     loop

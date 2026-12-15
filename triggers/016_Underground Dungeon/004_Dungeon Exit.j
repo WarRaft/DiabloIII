@@ -2,7 +2,7 @@
 // Trigger: Dungeon Exit
 //===========================================================================
 function Trig_Dungeon_Exit_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'Hamg' or GetUnitTypeId(GetTriggerUnit()) == 'Otch' or GetUnitTypeId(GetTriggerUnit()) == 'Ulic' or GetUnitTypeId(GetTriggerUnit()) == 'O002' or GetOwningPlayer(GetTriggerUnit()) == Player(0) ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'Hamg' or GetUnitTypeId(GetTriggerUnit()) == 'Otch' or GetUnitTypeId(GetTriggerUnit()) == 'Ulic' or GetUnitTypeId(GetTriggerUnit()) == 'O002' or GetOwningPlayer(GetTriggerUnit()) == Player(0)
 endfunction
 
 function Trig_Dungeon_Exit_Actions

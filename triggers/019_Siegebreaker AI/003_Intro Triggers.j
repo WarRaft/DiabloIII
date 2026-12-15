@@ -2,7 +2,7 @@
 // Trigger: Intro Triggers
 //===========================================================================
 function Trig_Intro_Triggers_Conditions returns boolean
-    return not ( not ( udg_Tree_Deaths == 4 ) )
+    return udg_Tree_Deaths == 4
 endfunction
 
 function Trig_Intro_Triggers_Actions

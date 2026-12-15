@@ -7,7 +7,7 @@
 // 1. A Barbarian comes into play with 0 mana.
 //===========================================================================
 function Trig_Hero_Pick_Conditions returns boolean
-    return not ( not (not udg_PlayerSelectsUnit[GetConvertedPlayerId(GetTriggerPlayer())]) ) and not ( not ( udg_TempUnitArray[GetConvertedPlayerId(GetTriggerPlayer())] == GetTriggerUnit() ) )
+    return not udg_PlayerSelectsUnit[GetConvertedPlayerId(GetTriggerPlayer())] and udg_TempUnitArray[GetConvertedPlayerId(GetTriggerPlayer())] == GetTriggerUnit()
 endfunction
 
 function Trig_Hero_Pick_Actions

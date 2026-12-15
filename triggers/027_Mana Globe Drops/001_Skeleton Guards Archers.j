@@ -2,7 +2,7 @@
 // Trigger: Skeleton Guards Archers
 //===========================================================================
 function Trig_Skeleton_Guards_Archers_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00N' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00N'
 endfunction
 
 function Trig_Skeleton_Guards_Archers_Actions

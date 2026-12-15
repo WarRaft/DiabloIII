@@ -2,7 +2,7 @@
 // Trigger: Hero Repick
 //===========================================================================
 function Trig_Hero_Repick_Conditions returns boolean
-    return not ( not (not udg_DisableRepick[GetConvertedPlayerId(GetTriggerPlayer())]) )
+    return not udg_DisableRepick[GetConvertedPlayerId(GetTriggerPlayer())]
 endfunction
 
 function Trig_Hero_Repick_Actions

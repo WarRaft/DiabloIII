@@ -2,7 +2,7 @@
 // Trigger: Time Shield Optimised
 //===========================================================================
 function Trig_Time_Shield_Optimised_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A00R' ) )
+    return GetSpellAbilityId() == 'A00R'
 endfunction
 
 function Trig_Time_Shield_Optimised_Actions

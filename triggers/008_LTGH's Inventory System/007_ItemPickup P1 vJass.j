@@ -4,84 +4,84 @@
 // The one which prevents items that don't 'work' being picked up.
  //from being*
 function Trig_Untitled_Trigger_001_Func001Func001C returns boolean
-    return not ( not (not udg_TempBoolean) )
+    return not udg_TempBoolean
 endfunction
 
 
 
 function Trig_Untitled_Trigger_001_Func002Func001Func001C returns boolean
-    return not ( not (GetItemTypeId(GetManipulatedItem()) == udg_A_Belt_Item_Type[bj_forLoopAIndex] or GetItemTypeId(GetManipulatedItem()) == udg_A_Boots_Item_Type[bj_forLoopAIndex] or GetItemTypeId(GetManipulatedItem()) == udg_A_Gloves_Item_Type[bj_forLoopAIndex] or GetItemTypeId(GetManipulatedItem()) == udg_A_Neckless_Item_Type[bj_forLoopAIndex] or GetItemTypeId(GetManipulatedItem()) == udg_A_Ring_Item_Type[bj_forLoopAIndex]) )
+    return GetItemTypeId(GetManipulatedItem()) == udg_A_Belt_Item_Type[bj_forLoopAIndex] or GetItemTypeId(GetManipulatedItem()) == udg_A_Boots_Item_Type[bj_forLoopAIndex] or GetItemTypeId(GetManipulatedItem()) == udg_A_Gloves_Item_Type[bj_forLoopAIndex] or GetItemTypeId(GetManipulatedItem()) == udg_A_Neckless_Item_Type[bj_forLoopAIndex] or GetItemTypeId(GetManipulatedItem()) == udg_A_Ring_Item_Type[bj_forLoopAIndex]
 endfunction
 
 ///////////////////////////////////////////////////////////////////////////////////////////
 function Trig_ItemPickup_P1_Conditions returns boolean
-    return not ( not ( udg_Heroes[1] == GetTriggerUnit() ) )
+    return udg_Heroes[1] == GetTriggerUnit()
 endfunction
 
 function Trig_ItemPickup_P1_Func005Func001Func001C returns boolean
-    return not ( not ( bj_forLoopAIndex == 34 ) ) and not ( not (not udg_Inventory_Found_Slot) )
+    return bj_forLoopAIndex == 34 and not udg_Inventory_Found_Slot
 endfunction
 
 
 
 function Trig_ItemPickup_P1_Func012Func001Func001C returns boolean
-    return not ( not ( GetItemLevel(GetManipulatedItem()) == bj_forLoopAIndex ) )
+    return GetItemLevel(GetManipulatedItem()) == bj_forLoopAIndex
 endfunction
 
 function Trig_ItemPickup_P1_Func012C returns boolean
-    return not ( not ( GetItemType(GetManipulatedItem()) == ITEM_TYPE_ARTIFACT ) )
+    return GetItemType(GetManipulatedItem()) == ITEM_TYPE_ARTIFACT
 endfunction
 
 
 function Trig_ItemPickup_P1_Func014C returns boolean
-    return not ( not ( GetItemType(GetManipulatedItem()) == ITEM_TYPE_CAMPAIGN ) )
+    return GetItemType(GetManipulatedItem()) == ITEM_TYPE_CAMPAIGN
 endfunction
 
 
 function Trig_ItemPickup_P1_Func016C returns boolean
-    return not ( not ( GetItemType(GetManipulatedItem()) == ITEM_TYPE_POWERUP ) )
+    return GetItemType(GetManipulatedItem()) == ITEM_TYPE_POWERUP
 endfunction
 
 
 
 function Trig_ItemPickup_P1_Func020Func002Func001C returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == udg_A_Helmet_Item_Type[bj_forLoopAIndex] ) )
+    return GetItemTypeId(GetManipulatedItem()) == udg_A_Helmet_Item_Type[bj_forLoopAIndex]
 endfunction
 
 
 function Trig_ItemPickup_P1_Func020Func006Func001C returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == udg_A_Neckless_Item_Type[bj_forLoopAIndex] ) )
+    return GetItemTypeId(GetManipulatedItem()) == udg_A_Neckless_Item_Type[bj_forLoopAIndex]
 endfunction
 
 function Trig_ItemPickup_P1_Func020Func008Func001C returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == udg_A_Gloves_Item_Type[bj_forLoopAIndex] ) )
+    return GetItemTypeId(GetManipulatedItem()) == udg_A_Gloves_Item_Type[bj_forLoopAIndex]
 endfunction
 
 function Trig_ItemPickup_P1_Func020Func010Func001C returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == udg_A_Pants_Item_Type[bj_forLoopAIndex] ) )
+    return GetItemTypeId(GetManipulatedItem()) == udg_A_Pants_Item_Type[bj_forLoopAIndex]
 endfunction
 
 function Trig_ItemPickup_P1_Func020Func012Func001C returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == udg_A_Belt_Item_Type[bj_forLoopAIndex] ) )
+    return GetItemTypeId(GetManipulatedItem()) == udg_A_Belt_Item_Type[bj_forLoopAIndex]
 endfunction
 
 function Trig_ItemPickup_P1_Func020Func014Func001C returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == udg_A_Boots_Item_Type[bj_forLoopAIndex] ) )
+    return GetItemTypeId(GetManipulatedItem()) == udg_A_Boots_Item_Type[bj_forLoopAIndex]
 endfunction
 
 function Trig_ItemPickup_P1_Func020Func016Func001C returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == udg_A_Ring_Item_Type[bj_forLoopAIndex] ) )
+    return GetItemTypeId(GetManipulatedItem()) == udg_A_Ring_Item_Type[bj_forLoopAIndex]
 endfunction
 
 
 function Trig_ItemPickup_P1_Func020C returns boolean
-    return not ( not ( GetItemType(GetManipulatedItem()) == ITEM_TYPE_CHARGED ) )
+    return GetItemType(GetManipulatedItem()) == ITEM_TYPE_CHARGED
 endfunction
 
 // HERE!
 
 function Trig_ItemPickup_P1_Func123A returns boolean
-    return not ( not ( 'ankh' == GetItemTypeId(GetManipulatedItem()) ) )
+    return 'ankh' == GetItemTypeId(GetManipulatedItem())
 endfunction
 
 function Trig_ItemPickup_P1_Actions
@@ -92,7 +92,7 @@ function Trig_ItemPickup_P1_Actions
     bj_forLoopAIndexEnd = 34
     loop
         exitwhen bj_forLoopAIndex > bj_forLoopAIndexEnd
-        if not ( not (not ( not ( udg_Inventory_Item_Player1[bj_forLoopAIndex] == null ) ) and not ( not (not udg_Inventory_Found_Slot) )) ) then
+        if udg_Inventory_Item_Player1[bj_forLoopAIndex] == null and not udg_Inventory_Found_Slot then
             udg_A_Inventory_FirstEmpty_Player1 = bj_forLoopAIndex
             udg_Inventory_Found_Slot = true
         else

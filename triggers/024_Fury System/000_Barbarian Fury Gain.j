@@ -2,7 +2,7 @@
 // Trigger: Barbarian Fury Gain
 //===========================================================================
 function Trig_Barbarian_Fury_Gain_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'AUim' or GetSpellAbilityId() == 'AOws' or GetSpellAbilityId() == 'A002' or GetSpellAbilityId() == 'A01B' ) )
+    return GetSpellAbilityId() == 'AUim' or GetSpellAbilityId() == 'AOws' or GetSpellAbilityId() == 'A002' or GetSpellAbilityId() == 'A01B'
 endfunction
 
 function Trig_Barbarian_Fury_Gain_Actions

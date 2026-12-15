@@ -2,7 +2,7 @@
 // Trigger: Blue Poison Zombies
 //===========================================================================
 function Trig_Blue_Poison_Zombies_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n008' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n008'
 endfunction
 
 

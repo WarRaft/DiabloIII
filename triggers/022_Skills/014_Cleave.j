@@ -2,7 +2,7 @@
 // Trigger: Cleave
 //===========================================================================
 function Trig_Cleave_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A01B' ) )
+    return GetSpellAbilityId() == 'A01B'
 endfunction
 
 function Trig_Cleave_Actions

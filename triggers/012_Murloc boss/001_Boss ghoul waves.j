@@ -2,7 +2,7 @@
 // Trigger: Boss ghoul waves
 //===========================================================================
 function Trig_Boss_ghoul_waves_Conditions returns boolean
-    return not ( not ( GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 9000.00 * udg_Boss_HP * 0.60 ) )
+    return GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 9000.00 * udg_Boss_HP * 0.60
 endfunction
 
 function Trig_Boss_ghoul_waves_Actions

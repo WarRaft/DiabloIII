@@ -2,7 +2,7 @@
 // Trigger: Mammoth
 //===========================================================================
 function Trig_Mammoth_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'nmit' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'nmit'
 endfunction
 
 function Trig_Mammoth_Actions

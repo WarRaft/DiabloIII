@@ -2,7 +2,7 @@
 // Trigger: Dark Cultist
 //===========================================================================
 function Trig_Dark_Cultist_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'u008' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'u008'
 endfunction
 
 

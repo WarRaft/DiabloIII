@@ -2,7 +2,7 @@
 // Trigger: WD Summoning Book
 //===========================================================================
 function Trig_WD_Summoning_Book_Conditions returns boolean
-    return not ( not ( GetLearnedSkill() == 'A03V' ) )
+    return GetLearnedSkill() == 'A03V'
 endfunction
 
 function Trig_WD_Summoning_Book_Actions

@@ -2,7 +2,7 @@
 // Trigger: Energy Strike
 //===========================================================================
 function Trig_Energy_Strike_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A000' ) )
+    return GetSpellAbilityId() == 'A000'
 endfunction
 
 function Trig_Energy_Strike_Actions

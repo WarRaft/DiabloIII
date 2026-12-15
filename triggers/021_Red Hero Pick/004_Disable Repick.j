@@ -2,7 +2,7 @@
 // Trigger: Disable Repick
 //===========================================================================
 function Trig_Disable_Repick_Conditions returns boolean
-    return not ( not ( IsUnitType(GetTriggerUnit(), UNIT_TYPE_HERO) and GetOwningPlayer(udg_Heroes[GetConvertedPlayerId(GetOwningPlayer(GetEnteringUnit()))]) == GetOwningPlayer(GetEnteringUnit()) ) )
+    return IsUnitType(GetTriggerUnit(), UNIT_TYPE_HERO) and GetOwningPlayer(udg_Heroes[GetConvertedPlayerId(GetOwningPlayer(GetEnteringUnit()))]) == GetOwningPlayer(GetEnteringUnit())
 endfunction
 
 function Trig_Disable_Repick_Actions

@@ -2,7 +2,7 @@
 // Trigger: The unburied
 //===========================================================================
 function Trig_The_unburied_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'nfra' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'nfra'
 endfunction
 
 function Trig_The_unburied_Actions

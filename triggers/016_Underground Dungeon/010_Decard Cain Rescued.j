@@ -2,7 +2,7 @@
 // Trigger: Decard Cain Rescued
 //===========================================================================
 function Trig_Decard_Cain_Rescued_Conditions returns boolean
-    return not ( not ( GetTriggerUnit() == gg_unit_n00H_0095 ) )
+    return GetTriggerUnit() == gg_unit_n00H_0095
 endfunction
 
 function Trig_Decard_Cain_Rescued_Actions

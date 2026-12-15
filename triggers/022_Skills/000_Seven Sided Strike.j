@@ -10,7 +10,7 @@ endfunction
 // Trigger: Seven Sided Strike
 //===========================================================================
 function Trig_Seven_Sided_Strike_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'AHtb' ) )
+    return GetSpellAbilityId() == 'AHtb'
 endfunction
 
 function Trig_Seven_Sided_Strike_Actions

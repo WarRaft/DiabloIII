@@ -2,7 +2,7 @@
 // Trigger: Mana Globe Pickup
 //===========================================================================
 function Trig_Mana_Globe_Pickup_Conditions returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == 'I00O' ) )
+    return GetItemTypeId(GetManipulatedItem()) == 'I00O'
 endfunction
 
 function Trig_Mana_Globe_Pickup_Actions

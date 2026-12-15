@@ -2,7 +2,7 @@
 // Trigger: Zombies Jeremiah Death
 //===========================================================================
 function Trig_Zombies_Jeremiah_Death_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n003' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n003'
 endfunction
 
 function Trig_Zombies_Jeremiah_Death_Actions

@@ -2,7 +2,7 @@
 // Trigger: Pulse Wizard
 //===========================================================================
 function Trig_Pulse_Wizard_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A00N' ) )
+    return GetSpellAbilityId() == 'A00N'
 endfunction
 
 function Trig_Pulse_Wizard_Actions

@@ -2,7 +2,7 @@
 // Trigger: Quake01
 //===========================================================================
 function Trig_Quake01_Conditions returns boolean
-    return not ( not ( GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 20000.00 * udg_Boss_HP * 0.80 ) )
+    return GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 20000.00 * udg_Boss_HP * 0.80
 endfunction
 
 function Trig_Quake01_Actions

@@ -3,7 +3,7 @@
 // Trigger: Slam
 //===========================================================================
 function Trig_Slam_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'ACtc' ) )
+    return GetSpellAbilityId() == 'ACtc'
 endfunction
 
 function Trig_Slam_Actions

@@ -3,7 +3,7 @@
 // Trigger: Warstomp NH
 //===========================================================================
 function Trig_Warstomp_NH_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'Awrs' ) )
+    return GetSpellAbilityId() == 'Awrs'
 endfunction
 
 function Trig_Warstomp_NH_Actions

@@ -2,7 +2,7 @@
 // Trigger: Summon Minions 2
 //===========================================================================
 function Trig_Summon_Minions_2_Conditions returns boolean
-    return not ( not ( GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 26000.00 * udg_Boss_HP * 0.30 ) )
+    return GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 26000.00 * udg_Boss_HP * 0.30
 endfunction
 
 function Trig_Summon_Minions_2_Actions

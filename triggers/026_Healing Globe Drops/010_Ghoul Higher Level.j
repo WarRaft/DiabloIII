@@ -2,7 +2,7 @@
 // Trigger: Ghoul Higher Level
 //===========================================================================
 function Trig_Ghoul_Higher_Level_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00S' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00S'
 endfunction
 
 function Trig_Ghoul_Higher_Level_Actions

@@ -2,7 +2,7 @@
 // Trigger: Khazra Retreat
 //===========================================================================
 function Trig_Khazra_Retreat_Conditions returns boolean
-    return not ( not ( GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 4500.00 * udg_Boss_HP * 0.30 ) )
+    return GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 4500.00 * udg_Boss_HP * 0.30
 endfunction
 
 function Trig_Khazra_Retreat_Actions

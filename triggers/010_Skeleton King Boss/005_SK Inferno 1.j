@@ -6,7 +6,7 @@ endfunction
 // Trigger: SK Inferno 1
 //===========================================================================
 function Trig_SK_Inferno_1_Conditions returns boolean
-    return not ( not ( GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 16000.00 * udg_Boss_HP * 0.70 ) )
+    return GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 16000.00 * udg_Boss_HP * 0.70
 endfunction
 
 function Trig_SK_Inferno_1_Actions

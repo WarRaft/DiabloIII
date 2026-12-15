@@ -8,7 +8,7 @@
 // 2. Set a cooldown on the mana leak of the barbarian
 //===========================================================================
 function Trig_Barbarian_Rage_Gain_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetAttacker()) == 'Otch' ) )
+    return GetUnitTypeId(GetAttacker()) == 'Otch'
 endfunction
 
 function Trig_Barbarian_Rage_Gain_Actions

@@ -2,7 +2,7 @@
 // Trigger: Dark Summoners
 //===========================================================================
 function Trig_Dark_Summoners_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'u00A' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'u00A'
 endfunction
 
 function Trig_Dark_Summoners_Actions

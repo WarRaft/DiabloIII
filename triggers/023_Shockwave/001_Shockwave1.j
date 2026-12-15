@@ -2,7 +2,7 @@
 // Trigger: Shockwave1
 //===========================================================================
 function Trig_Shockwave1_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A01K' ) )
+    return GetSpellAbilityId() == 'A01K'
 endfunction
 
 function Trig_Shockwave1_Actions

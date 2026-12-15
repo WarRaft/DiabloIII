@@ -2,7 +2,7 @@
 // Trigger: Greater Ghoul
 //===========================================================================
 function Trig_Greater_Ghoul_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00J' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00J'
 endfunction
 
 function Trig_Greater_Ghoul_Actions

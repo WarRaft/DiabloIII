@@ -2,7 +2,7 @@
 // Trigger: Skeleton Archer
 //===========================================================================
 function Trig_Skeleton_Archer_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'nska' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'nska'
 endfunction
 
 function Trig_Skeleton_Archer_Actions

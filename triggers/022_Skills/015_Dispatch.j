@@ -4,7 +4,7 @@
 // Trigger: Dispatch
 //===========================================================================
 function Trig_Dispatch_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A01C' ) )
+    return GetSpellAbilityId() == 'A01C'
 endfunction
 
 function Trig_Dispatch_Actions

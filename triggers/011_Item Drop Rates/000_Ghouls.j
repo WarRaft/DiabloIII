@@ -2,7 +2,7 @@
 // Trigger: Ghouls
 //===========================================================================
 function Trig_Ghouls_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'nmcf' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'nmcf'
 endfunction
 
 function Trig_Ghouls_Actions

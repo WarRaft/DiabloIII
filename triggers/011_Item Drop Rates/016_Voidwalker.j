@@ -2,7 +2,7 @@
 // Trigger: Voidwalker
 //===========================================================================
 function Trig_Voidwalker_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'nvde' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'nvde'
 endfunction
 
 function Trig_Voidwalker_Actions

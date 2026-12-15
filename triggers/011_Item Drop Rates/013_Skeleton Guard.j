@@ -2,7 +2,7 @@
 // Trigger: Skeleton Guard
 //===========================================================================
 function Trig_Skeleton_Guard_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'u004' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'u004'
 endfunction
 
 function Trig_Skeleton_Guard_Actions

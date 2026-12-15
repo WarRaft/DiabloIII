@@ -2,7 +2,7 @@
 // Trigger: Zombies 02
 //===========================================================================
 function Trig_Zombies_02_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n005' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n005'
 endfunction
 
 function Trig_Zombies_02_Actions

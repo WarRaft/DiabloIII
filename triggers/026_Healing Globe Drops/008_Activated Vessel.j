@@ -2,7 +2,7 @@
 // Trigger: Activated Vessel
 //===========================================================================
 function Trig_Activated_Vessel_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00P' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00P'
 endfunction
 
 function Trig_Activated_Vessel_Actions

@@ -2,7 +2,7 @@
 // Trigger: Deepground Ghost
 //===========================================================================
 function Trig_Deepground_Ghost_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00E' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00E'
 endfunction
 
 

@@ -17,7 +17,7 @@ endfunction
 // Trigger: Inventory Switch Camera
 //===========================================================================
 function Trig_Inventory_Switch_Camera_Conditions returns boolean
-    return not ( not ( udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())] != null ) ) and not ( not (not udg_TurnCameraOff) )
+    return udg_Heroes[GetConvertedPlayerId(GetTriggerPlayer())] != null and not udg_TurnCameraOff
 endfunction
 
 function Trig_Inventory_Switch_Camera_Actions

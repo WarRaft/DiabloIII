@@ -2,7 +2,7 @@
 // Trigger: The unburied lower
 //===========================================================================
 function Trig_The_unburied_lower_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00A' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00A'
 endfunction
 
 function Trig_The_unburied_lower_Actions

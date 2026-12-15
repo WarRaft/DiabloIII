@@ -4,7 +4,7 @@
 // Trigger: Hundred Fists
 //===========================================================================
 function Trig_Hundred_Fists_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A051' ) )
+    return GetSpellAbilityId() == 'A051'
 endfunction
 
 function Trig_Hundred_Fists_Actions

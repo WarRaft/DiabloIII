@@ -2,7 +2,7 @@
 // Trigger: Impen
 //===========================================================================
 function Trig_Impen_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'AHds' ) )
+    return GetSpellAbilityId() == 'AHds'
 endfunction
 
 function Trig_Impen_Actions

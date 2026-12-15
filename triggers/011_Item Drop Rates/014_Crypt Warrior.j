@@ -2,7 +2,7 @@
 // Trigger: Crypt Warrior
 //===========================================================================
 function Trig_Crypt_Warrior_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'u005' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'u005'
 endfunction
 
 function Trig_Crypt_Warrior_Actions

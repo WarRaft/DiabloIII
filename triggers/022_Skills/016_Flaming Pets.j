@@ -2,7 +2,7 @@
 // Trigger: Flaming Pets
 //===========================================================================
 function Trig_Flaming_Pets_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A004' ) )
+    return GetSpellAbilityId() == 'A004'
 endfunction
 
 function Trig_Flaming_Pets_Actions

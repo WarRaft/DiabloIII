@@ -2,7 +2,7 @@
 // Trigger: Beserkers
 //===========================================================================
 function Trig_Beserkers_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'nfov' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'nfov'
 endfunction
 
 function Trig_Beserkers_Actions

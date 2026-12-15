@@ -2,7 +2,7 @@
 // Trigger: Charge Ability
 //===========================================================================
 function Trig_Charge_Ability_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'ANbr' ) )
+    return GetSpellAbilityId() == 'ANbr'
 endfunction
 
 function Trig_Charge_Ability_Actions

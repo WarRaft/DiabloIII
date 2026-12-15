@@ -2,7 +2,7 @@
 // Trigger: Trees Die
 //===========================================================================
 function Trig_Trees_Die_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00G' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00G'
 endfunction
 
 function Trig_Trees_Die_Actions

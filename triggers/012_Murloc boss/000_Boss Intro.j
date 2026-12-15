@@ -2,7 +2,7 @@
 // Trigger: Boss Intro
 //===========================================================================
 function Trig_Boss_Intro_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'Hamg' or GetUnitTypeId(GetTriggerUnit()) == 'Otch' or GetUnitTypeId(GetTriggerUnit()) == 'Ulic' or GetUnitTypeId(GetTriggerUnit()) == 'O002' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'Hamg' or GetUnitTypeId(GetTriggerUnit()) == 'Otch' or GetUnitTypeId(GetTriggerUnit()) == 'Ulic' or GetUnitTypeId(GetTriggerUnit()) == 'O002'
 endfunction
 
 function Trig_Boss_Intro_Actions

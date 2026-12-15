@@ -2,7 +2,7 @@
 // Trigger: Combo Axe Throw
 //===========================================================================
 function Trig_Combo_Axe_Throw_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A01L' ) )
+    return GetSpellAbilityId() == 'A01L'
 endfunction
 
 function Trig_Combo_Axe_Throw_Actions

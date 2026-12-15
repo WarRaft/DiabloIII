@@ -2,7 +2,7 @@
 // Trigger: Grotesque
 //===========================================================================
 function Trig_Grotesque_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n001' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n001'
 endfunction
 
 function Trig_Grotesque_Actions

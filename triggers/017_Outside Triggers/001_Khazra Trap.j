@@ -2,7 +2,7 @@
 // Trigger: Khazra Trap
 //===========================================================================
 function Trig_Khazra_Trap_Conditions returns boolean
-    return not ( not ( GetOwningPlayer(GetTriggerUnit()) == Player(0) or GetOwningPlayer(GetTriggerUnit()) == Player(1) or GetOwningPlayer(GetTriggerUnit()) == Player(2) or GetOwningPlayer(GetTriggerUnit()) == Player(3) or GetOwningPlayer(GetTriggerUnit()) == Player(4) or GetOwningPlayer(GetTriggerUnit()) == Player(5) ) )
+    return GetOwningPlayer(GetTriggerUnit()) == Player(0) or GetOwningPlayer(GetTriggerUnit()) == Player(1) or GetOwningPlayer(GetTriggerUnit()) == Player(2) or GetOwningPlayer(GetTriggerUnit()) == Player(3) or GetOwningPlayer(GetTriggerUnit()) == Player(4) or GetOwningPlayer(GetTriggerUnit()) == Player(5)
 endfunction
 
 function Trig_Khazra_Trap_Actions

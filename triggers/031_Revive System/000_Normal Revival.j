@@ -7,7 +7,7 @@
 // 1. A Barbarian comes back from the dead with 0 mana.
 //===========================================================================
 function Trig_Normal_Revival_Conditions returns boolean
-    return not ( not ( GetTriggerUnit() == udg_Heroes[GetConvertedPlayerId(GetOwningPlayer(GetTriggerUnit()))] ) )
+    return GetTriggerUnit() == udg_Heroes[GetConvertedPlayerId(GetOwningPlayer(GetTriggerUnit()))]
 endfunction
 
 function Trig_Normal_Revival_Actions

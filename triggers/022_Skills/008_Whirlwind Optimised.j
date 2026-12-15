@@ -2,7 +2,7 @@
 // Trigger: Whirlwind Optimised
 //===========================================================================
 function Trig_Whirlwind_Optimised_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A002' ) )
+    return GetSpellAbilityId() == 'A002'
 endfunction
 
 function Trig_Whirlwind_Optimised_Actions

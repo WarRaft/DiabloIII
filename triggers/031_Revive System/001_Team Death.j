@@ -2,7 +2,7 @@
 // Trigger: Team Death
 //===========================================================================
 function Trig_Team_Death_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'Hamg' or GetUnitTypeId(GetTriggerUnit()) == 'Otch' or GetUnitTypeId(GetTriggerUnit()) == 'Ulic' or GetUnitTypeId(GetTriggerUnit()) == 'O002' and udg_Revive[0] and udg_Revive[1] and udg_Revive[2] and udg_Revive[3] and udg_Revive[4] and udg_Revive[5] ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'Hamg' or GetUnitTypeId(GetTriggerUnit()) == 'Otch' or GetUnitTypeId(GetTriggerUnit()) == 'Ulic' or GetUnitTypeId(GetTriggerUnit()) == 'O002' and udg_Revive[0] and udg_Revive[1] and udg_Revive[2] and udg_Revive[3] and udg_Revive[4] and udg_Revive[5]
 endfunction
 
 function Trig_Team_Death_Actions

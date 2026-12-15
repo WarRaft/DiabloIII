@@ -2,7 +2,7 @@
 // Trigger: Thousand Pounder
 //===========================================================================
 function Trig_Thousand_Pounder_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n004' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n004'
 endfunction
 
 function Trig_Thousand_Pounder_Actions

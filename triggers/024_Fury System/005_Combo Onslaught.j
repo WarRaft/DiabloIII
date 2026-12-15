@@ -2,7 +2,7 @@
 // Trigger: Combo Onslaught
 //===========================================================================
 function Trig_Combo_Onslaught_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A04N' ) )
+    return GetSpellAbilityId() == 'A04N'
 endfunction
 
 function Trig_Combo_Onslaught_Actions

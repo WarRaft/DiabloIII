@@ -2,7 +2,7 @@
 // Trigger: Barbarian Rage Fix
 //===========================================================================
 function Trig_Barbarian_Rage_Fix_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'Otch' and GetIssuedOrderId() == String2OrderIdBJ("stop") ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'Otch' and GetIssuedOrderId() == String2OrderIdBJ("stop")
 endfunction
 
 function Trig_Barbarian_Rage_Fix_Actions

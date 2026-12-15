@@ -3,7 +3,7 @@
 // Trigger: Warstomp Copy
 //===========================================================================
 function Trig_Warstomp_Copy_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A04Z' ) )
+    return GetSpellAbilityId() == 'A04Z'
 endfunction
 
 

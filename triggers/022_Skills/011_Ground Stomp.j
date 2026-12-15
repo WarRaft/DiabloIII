@@ -2,7 +2,7 @@
 // Trigger: Ground Stomp
 //===========================================================================
 function Trig_Ground_Stomp_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'AOws' ) )
+    return GetSpellAbilityId() == 'AOws'
 endfunction
 
 function Trig_Ground_Stomp_Actions

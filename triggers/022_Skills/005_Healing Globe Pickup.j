@@ -2,7 +2,7 @@
 // Trigger: Healing Globe Pickup
 //===========================================================================
 function Trig_Healing_Globe_Pickup_Conditions returns boolean
-    return not ( not ( GetItemTypeId(GetManipulatedItem()) == 'I00N' ) )
+    return GetItemTypeId(GetManipulatedItem()) == 'I00N'
 endfunction
 
 function Trig_Healing_Globe_Pickup_Actions

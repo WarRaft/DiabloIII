@@ -2,7 +2,7 @@
 // Trigger: Khazra
 //===========================================================================
 function Trig_Khazra_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'nsty' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'nsty'
 endfunction
 
 function Trig_Khazra_Actions

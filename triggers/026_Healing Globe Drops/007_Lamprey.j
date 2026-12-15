@@ -2,7 +2,7 @@
 // Trigger: Lamprey
 //===========================================================================
 function Trig_Lamprey_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00C' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00C'
 endfunction
 
 function Trig_Lamprey_Actions

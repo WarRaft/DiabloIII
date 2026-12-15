@@ -2,7 +2,7 @@
 // Trigger: SK Summon 3
 //===========================================================================
 function Trig_SK_Summon_3_Conditions returns boolean
-    return not ( not ( GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 16000.00 * udg_Boss_HP * 0.20 ) )
+    return GetUnitState(GetTriggerUnit(), UNIT_STATE_LIFE) <= 16000.00 * udg_Boss_HP * 0.20
 endfunction
 
 function Trig_SK_Summon_3_Actions

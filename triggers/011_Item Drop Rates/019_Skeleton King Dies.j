@@ -2,7 +2,7 @@
 // Trigger: Skeleton King Dies
 //===========================================================================
 function Trig_Skeleton_King_Dies_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n002' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n002'
 endfunction
 
 function Trig_Skeleton_King_Dies_Actions

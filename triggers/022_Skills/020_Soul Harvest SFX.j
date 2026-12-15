@@ -2,7 +2,7 @@
 // Trigger: Soul Harvest SFX
 //===========================================================================
 function Trig_Soul_Harvest_SFX_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'AHdr' ) )
+    return GetSpellAbilityId() == 'AHdr'
 endfunction
 
 function Trig_Soul_Harvest_SFX_Actions

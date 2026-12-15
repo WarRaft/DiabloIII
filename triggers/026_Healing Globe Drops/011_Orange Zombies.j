@@ -2,7 +2,7 @@
 // Trigger: Orange Zombies
 //===========================================================================
 function Trig_Orange_Zombies_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n009' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n009'
 endfunction
 
 

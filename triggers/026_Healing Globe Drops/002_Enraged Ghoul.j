@@ -2,7 +2,7 @@
 // Trigger: Enraged Ghoul
 //===========================================================================
 function Trig_Enraged_Ghoul_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00D' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00D'
 endfunction
 
 function Trig_Enraged_Ghoul_Actions

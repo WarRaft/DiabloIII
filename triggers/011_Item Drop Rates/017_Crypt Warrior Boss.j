@@ -2,7 +2,7 @@
 // Trigger: Crypt Warrior Boss
 //===========================================================================
 function Trig_Crypt_Warrior_Boss_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'u003' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'u003'
 endfunction
 
 function Trig_Crypt_Warrior_Boss_Actions

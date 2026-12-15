@@ -17,7 +17,7 @@ endfunction
 // SH_HealthBoost_Increasement = procent additional health restored per level, including level 1
 //===========================================================================
 function Trig_SH_Cast_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A01O' ) )
+    return GetSpellAbilityId() == 'A01O'
 endfunction
 
 function Trig_SH_Cast_Actions

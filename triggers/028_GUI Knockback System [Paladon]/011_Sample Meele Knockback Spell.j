@@ -2,7 +2,7 @@
 // Trigger: Sample Meele Knockback Spell
 //===========================================================================
 function Trig_Sample_Meele_Knockback_Spell_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'ACfb' ) )
+    return GetSpellAbilityId() == 'ACfb'
 endfunction
 
 function Trig_Sample_Meele_Knockback_Spell_Actions

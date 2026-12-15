@@ -2,7 +2,7 @@
 // Trigger: Greater Skeleton Guards
 //===========================================================================
 function Trig_Greater_Skeleton_Guards_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'n00T' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'n00T'
 endfunction
 
 function Trig_Greater_Skeleton_Guards_Actions

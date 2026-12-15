@@ -2,7 +2,7 @@
 // Trigger: Hero Selection
 //===========================================================================
 function Trig_Hero_Selection_Conditions returns boolean
-    return not ( not (not udg_PlayerSelectsUnit[GetConvertedPlayerId(GetTriggerPlayer())]) )
+    return not udg_PlayerSelectsUnit[GetConvertedPlayerId(GetTriggerPlayer())]
 endfunction
 
 function Trig_Hero_Selection_Actions

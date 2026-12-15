@@ -2,7 +2,7 @@
 // Trigger: Inventory Camera
 //===========================================================================
 function Trig_Inventory_Camera_Conditions returns boolean
-    return not ( not (not udg_TurnCameraOff) )
+    return not udg_TurnCameraOff
 endfunction
 
 function Trig_Inventory_Camera_Actions

@@ -2,7 +2,7 @@
 // Trigger: SK Shockwave
 //===========================================================================
 function Trig_SK_Shockwave_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'ACsh' ) )
+    return GetSpellAbilityId() == 'ACsh'
 endfunction
 
 function Trig_SK_Shockwave_Actions

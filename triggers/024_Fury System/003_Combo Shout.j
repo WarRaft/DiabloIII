@@ -2,7 +2,7 @@
 // Trigger: Combo Shout
 //===========================================================================
 function Trig_Combo_Shout_Conditions returns boolean
-    return not ( not ( GetSpellAbilityId() == 'A01J' ) )
+    return GetSpellAbilityId() == 'A01J'
 endfunction
 
 function Trig_Combo_Shout_Actions

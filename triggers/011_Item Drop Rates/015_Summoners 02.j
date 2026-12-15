@@ -2,7 +2,7 @@
 // Trigger: Summoners 02
 //===========================================================================
 function Trig_Summoners_02_Conditions returns boolean
-    return not ( not ( GetUnitTypeId(GetTriggerUnit()) == 'u001' ) )
+    return GetUnitTypeId(GetTriggerUnit()) == 'u001'
 endfunction
 
 function Trig_Summoners_02_Actions
