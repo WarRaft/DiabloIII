@@ -14,6 +14,7 @@ root=root
 
 // The code (JASS, vJASS, Zinc, cJass, Lua, AngelScript): folders and masks.
 [code]
+sources=triggers
 // sources=src
 
 // A build: the map made of the roots and the code (WC3: Build Map).
